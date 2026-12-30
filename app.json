@@ -1,0 +1,1 @@
+{"expo":{"name":"无限 Token","slug":"infinite-token","version":"0.1.0","orientation":"portrait","userInterfaceStyle":"light","android":{"package":"io.github.goumang.infinitetoken","versionCode":1,"allowBackup":false},"ios":{"bundleIdentifier":"io.github.goumang.infinitetoken","buildNumber":"1"},"web":{"bundler":"metro"},"icon":"./assets/icon.png"}}

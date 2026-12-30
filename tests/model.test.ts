@@ -1,0 +1,11 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {selectIdeas,setVote,columnsFor,parsePrefs,promptFor,type Idea} from '../src/model.ts';
+const a:Idea={id:'001',category:'science',title:{zh:'实验',en:'Experiments'},summary:{zh:'科学',en:'Research'},steps:{zh:['一','二','三'],en:['one','two','three']},reality:{zh:'边界',en:'Limits'}};
+const b:Idea={...a,id:'011',category:'history',title:{zh:'历史',en:'History'}};
+test('bookmark is reversible and exclusive with pass',()=>{let v=setVote({},a.id,'save');assert.equal(v[a.id],'save');v=setVote(v,a.id,'skip');assert.equal(v[a.id],'skip');assert.deepEqual(setVote(v,a.id,'skip'),{});});
+test('discovery excludes passed; saved and passed isolate selections',()=>{let v={ '001':'save','011':'skip'} as const;assert.deepEqual(selectIdeas([a,b],v,'all','all','').map(x=>x.id),['001']);assert.deepEqual(selectIdeas([a,b],v,'saved','all','').map(x=>x.id),['001']);assert.deepEqual(selectIdeas([a,b],v,'skipped','all','').map(x=>x.id),['011']);});
+test('category and bilingual search',()=>{assert.equal(selectIdeas([a,b],{},'all','history','历史').length,1);assert.equal(selectIdeas([a,b],{},'all','all','research').length,2);assert.equal(selectIdeas([a,b],{},'all','science','History').length,0);});
+test('masonry keeps all ideas exactly once',()=>{assert.deepEqual(columnsFor([a,b],2,'zh').flat().map(i=>i.id).sort(),['001','011']);});
+test('preferences validate shape and language',()=>{assert.deepEqual(parsePrefs('{"lang":"en","votes":{"001":"save","bad":"save","011":"other"}}'),{lang:'en',votes:{'001':'save'}});assert.deepEqual(parsePrefs('bad'),{votes:{}});});
+test('brief includes explicit constraints',()=>{assert.match(promptFor(a,'en'),/stopping criteria/);assert.match(promptFor(a,'zh'),/停止条件/);});

@@ -1,2 +1,28 @@
-# infinite-token
-Infinite Token / 无限 Token — a gallery of 100 thought experiments for the age of abundant AI computation.
+# 无限 Token · Infinite Token
+
+[English](README.en.md) | 简体中文
+
+> 如果 Token 不再是限制，人类还能做什么？
+
+**无限 Token** 是一个面向 AI 时代的灵感图鉴。假设模型推理的边际成本趋近于零，我们不再满足于让 AI 写一段文字，而是探索可以由持续推理、大规模并行探索、反复验证、长程模拟和极度个性化带来的新可能。
+
+## 产品
+
+- **100 个创意 · 10 个领域**：科学、历史、学习、软件、创意、工作、生活、社会、游戏和未来。
+- **双列瀑布流**：随手浏览，搜索和按领域筛选，逐步加载。
+- **候选清单**：收藏值得探索的创意，暂时略过不感兴趣的创意，随时恢复。
+- **创意详情**：每条包含设想、三步实验路径、现实边界和可复制的实验蓝图。
+- **中英文国际化**：自动匹配系统语言（中文或英文），也可手动切换。任一时刻仅展示所选语言。
+- **离线优先**：内置创意、选择保存在本机；不需要账号、API Key 或在线模型调用。
+
+这是一个思想实验集合，并不是无限算力服务。无限 Token 也不意味着拥有无限上下文、实时数据、真实世界资源或行动权限。每条创意均应通过实际实验验证。
+
+## 预览
+
+[在线体验（GitHub Pages）](https://goumang2020.github.io/infinite-token/) · [100 个创意清单](docs/IDEAS.md) · [English idea index](docs/IDEAS.en.md)
+
+![中文发现界面](docs/preview-zh.png)
+
+初版为跨平台原型。Android 为测试签名，不等同正式商店签名；实际手机及 iOS 原生体验仍待验证。
+
+[GitHub Releases](https://github.com/goumang2020/infinite-token/releases)

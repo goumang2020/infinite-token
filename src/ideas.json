@@ -1,0 +1,2802 @@
+[
+  {
+    "id": "001",
+    "category": "science",
+    "title": {
+      "zh": "万种解释实验室",
+      "en": "The Thousand-Hypothesis Lab"
+    },
+    "summary": {
+      "zh": "让每个陌生现象拥有一整棵可检验的因果假设树，递归追问每个假设的证据与反例。",
+      "en": "Grow a tree of testable competing explanations for each puzzle, recursively probing the evidence and counterexamples."
+    },
+    "steps": {
+      "zh": [
+        "描述现象与现有数据",
+        "生成相互竞争的假设",
+        "按可证伪性设计实验"
+      ],
+      "en": [
+        "Describe the observation and data",
+        "Generate competing hypotheses",
+        "Rank discriminating experiments"
+      ]
+    },
+    "reality": {
+      "zh": "假设不是发现；真实实验须由有资格的人执行。",
+      "en": "Hypotheses aren't discoveries; qualified people must run real experiments."
+    }
+  },
+  {
+    "id": "002",
+    "category": "science",
+    "title": {
+      "zh": "失败论文博物馆",
+      "en": "The Negative Results Museum"
+    },
+    "summary": {
+      "zh": "跨越大量经授权的研究记录，逐项链接负结果和相似实验条件，发现通常无人有空整理的失败规律。",
+      "en": "Relate negative results and comparable conditions across large sets of authorized records to reveal neglected patterns."
+    },
+    "steps": {
+      "zh": [
+        "导入授权研究记录",
+        "抽取方法和负结果",
+        "聚类相似实验并标注证据"
+      ],
+      "en": [
+        "Import authorized research records",
+        "Extract methods and negative results",
+        "Cluster similar trials with evidence"
+      ]
+    },
+    "reality": {
+      "zh": "未发表结果可能保密；只收获授权的内容。",
+      "en": "Unpublished results may be confidential; include only authorized records."
+    }
+  },
+  {
+    "id": "003",
+    "category": "science",
+    "title": {
+      "zh": "可疑数字扫描仪",
+      "en": "The Suspicious Numbers Scanner"
+    },
+    "summary": {
+      "zh": "对开放论文群的每一张表和公式逐项重算，用多条独立推理线路找单位、统计与证据的不一致。",
+      "en": "Recalculate every table and relevant equation across open papers, using independent analyses to flag inconsistencies."
+    },
+    "steps": {
+      "zh": [
+        "导入开放论文与数据",
+        "对照公式重新计算",
+        "输出带页码的疑点报告"
+      ],
+      "en": [
+        "Import open papers and data",
+        "Recalculate against formulas",
+        "Report flagged items with page references"
+      ]
+    },
+    "reality": {
+      "zh": "缺少原始数据时只能标记问题，不能判定错误。",
+      "en": "Without raw data, flag questions rather than declaring errors."
+    }
+  },
+  {
+    "id": "004",
+    "category": "science",
+    "title": {
+      "zh": "虚拟科学辩论厅",
+      "en": "Scientific Debate Arena"
+    },
+    "summary": {
+      "zh": "让多个相互独立的推理路线连续多轮挑战同一结论，寻找每轮之后仍未解决的分歧。",
+      "en": "Have independent analyses challenge a finding over many rounds and track every unresolved disagreement."
+    },
+    "steps": {
+      "zh": [
+        "读入文献和命题",
+        "分别构造支持反对论证",
+        "列出实验区分条件"
+      ],
+      "en": [
+        "Collect papers and claims",
+        "Build separate supporting and opposing cases",
+        "List tests that could distinguish them"
+      ]
+    },
+    "reality": {
+      "zh": "多轮模型辩论不是独立实验证据。",
+      "en": "Repeated model debate isn't independent experimental evidence."
+    }
+  },
+  {
+    "id": "005",
+    "category": "science",
+    "title": {
+      "zh": "城市物种季历",
+      "en": "Urban Species Calendar"
+    },
+    "summary": {
+      "zh": "持续读入多年公开物种观察，逐条解释地点、季节和观察偏差，构建精细的城市自然日历。",
+      "en": "Process years of public wildlife observations with location, season and observation-bias analysis to build a fine-grained natural calendar."
+    },
+    "steps": {
+      "zh": [
+        "选择城市和开放数据",
+        "识别季节与观察偏差",
+        "推荐低干扰观察路线"
+      ],
+      "en": [
+        "Choose a city and open data",
+        "Assess seasonality and observation bias",
+        "Suggest low-impact observation routes"
+      ]
+    },
+    "reality": {
+      "zh": "保护敏感物种位置；识别结果需专家或现场核验。",
+      "en": "Protect sensitive species locations; verify identifications in the field or with experts."
+    }
+  },
+  {
+    "id": "006",
+    "category": "science",
+    "title": {
+      "zh": "跨尺度世界模型",
+      "en": "Worlds Across Scales"
+    },
+    "summary": {
+      "zh": "从一滴水到海洋，把大量不同尺度的过程与文献模型连成可操作的地图，反复检查尺度衔接。",
+      "en": "Connect processes and published models from droplets to oceans in a large map, repeatedly checking cross-scale assumptions."
+    },
+    "steps": {
+      "zh": [
+        "选定系统和尺度",
+        "链接不同机制模型",
+        "展示适用条件与断点"
+      ],
+      "en": [
+        "Select a system and scales",
+        "Connect models of different mechanisms",
+        "Show assumptions and boundaries"
+      ]
+    },
+    "reality": {
+      "zh": "模型跨尺度外推可能失真；不能代替测量。",
+      "en": "Extrapolation across scales may fail; it cannot replace measurement."
+    }
+  },
+  {
+    "id": "007",
+    "category": "science",
+    "title": {
+      "zh": "实验室排错地图",
+      "en": "Lab Troubleshooting Atlas"
+    },
+    "summary": {
+      "zh": "对复杂实验中可能互相作用的失败因素递归做故障树分析，找出人力有限时容易漏掉的组合原因。",
+      "en": "Recursively analyze interacting failure factors in a complex experiment to expose combinations a time-limited review may miss."
+    },
+    "steps": {
+      "zh": [
+        "输入合规实验与日志",
+        "构造原因树",
+        "筛选低风险检查与资料"
+      ],
+      "en": [
+        "Enter approved experiment logs",
+        "Build a fault tree",
+        "Prioritize safe checks and references"
+      ]
+    },
+    "reality": {
+      "zh": "不为危险实验提供操作指引；由负责人审批。",
+      "en": "No instructions for hazardous experiments; obtain supervisor approval."
+    }
+  },
+  {
+    "id": "008",
+    "category": "science",
+    "title": {
+      "zh": "整季天文观测的平行宇宙",
+      "en": "Parallel Observatory Seasons"
+    },
+    "summary": {
+      "zh": "为整个观测季逐小时推演上万种天气、目标可见性与仪器切换情景；每次新观测进入后重新优化剩余计划。",
+      "en": "Simulate thousands of hourly weather, visibility and instrument scenarios for a whole observing season, then re-optimize after each new observation."
+    },
+    "steps": {
+      "zh": [
+        "建立设备、可见性和科学目标约束",
+        "并行求解成千种观测中断及候补序列",
+        "用历史天气回放和负责人评审比较覆盖率"
+      ],
+      "en": [
+        "Build instrument, visibility and scientific-goal constraints",
+        "Solve thousands of interruptions and alternative schedules in parallel",
+        "Compare coverage through historical weather replay and expert review"
+      ]
+    },
+    "reality": {
+      "zh": "必须使用真实天文数据并由设备负责人批准。",
+      "en": "Use verified astronomical data and obtain instrument-owner approval."
+    }
+  },
+  {
+    "id": "009",
+    "category": "science",
+    "title": {
+      "zh": "仿生灵感索引",
+      "en": "Biomimicry Index"
+    },
+    "summary": {
+      "zh": "横跨海量已发表生物机制与工程问题，筛选表面毫不相似却满足同一功能原理的候选组合。",
+      "en": "Search across extensive documented biological mechanisms and engineering challenges for unexpected functional matches."
+    },
+    "steps": {
+      "zh": [
+        "定义非危险工程难点",
+        "查找已知生物机制",
+        "设计可测的低成本原型"
+      ],
+      "en": [
+        "Define a benign engineering challenge",
+        "Find documented biological mechanisms",
+        "Design a measurable low-cost prototype"
+      ]
+    },
+    "reality": {
+      "zh": "仿生类比不证明可行；需要性能测试。",
+      "en": "Biological analogies don't establish feasibility; test performance."
+    }
+  },
+  {
+    "id": "010",
+    "category": "science",
+    "title": {
+      "zh": "开放科学复核赛",
+      "en": "Open Science Replication Quest"
+    },
+    "summary": {
+      "zh": "把一系列可公开验证的研究结论拆成大量独立复核路线，持续整合彼此的差异报告。",
+      "en": "Break a body of verifiable findings into independent replication routes and continually reconcile discrepancy reports."
+    },
+    "steps": {
+      "zh": [
+        "选择开放数据研究",
+        "重建分析步骤",
+        "生成差异报告与复查清单"
+      ],
+      "en": [
+        "Choose research with open data",
+        "Reconstruct analysis steps",
+        "Produce discrepancy reports and checklists"
+      ]
+    },
+    "reality": {
+      "zh": "重复分析不等于重复实验；记录数据版本和限制。",
+      "en": "Reanalysis isn't experimental replication; record versions and limitations."
+    }
+  },
+  {
+    "id": "011",
+    "category": "history",
+    "title": {
+      "zh": "同一天的世界",
+      "en": "One Day, Many Worlds"
+    },
+    "summary": {
+      "zh": "任选历史上的一天，跨地域阅读大量档案，拼出同时发生的事件与多种普通人的生活线索。",
+      "en": "Pick a historical date and synthesize many regional records into simultaneous events and everyday-life clues."
+    },
+    "steps": {
+      "zh": [
+        "选日期和地域",
+        "检索可查史料",
+        "拼接带时间置信度的时间轴"
+      ],
+      "en": [
+        "Choose a date and regions",
+        "Consult traceable records",
+        "Build a timeline with confidence ranges"
+      ]
+    },
+    "reality": {
+      "zh": "日期制度和史料详略不同；不补造未知细节。",
+      "en": "Calendars and record coverage differ; never invent missing details."
+    }
+  },
+  {
+    "id": "012",
+    "category": "history",
+    "title": {
+      "zh": "一条街的千年",
+      "en": "A Street Through Centuries"
+    },
+    "summary": {
+      "zh": "把几代人的地图、建筑档案、街景照片逐一对齐，建立一条街甚至整座城区的可追溯演变图。",
+      "en": "Align generations of maps, building records and street photographs into traceable changes across a neighborhood."
+    },
+    "steps": {
+      "zh": [
+        "上传授权地图",
+        "对齐地标与年代",
+        "生成可切换时间图层"
+      ],
+      "en": [
+        "Supply authorized maps",
+        "Align landmarks and dates",
+        "Build switchable historical layers"
+      ]
+    },
+    "reality": {
+      "zh": "旧地图存在测绘误差和版权限制。",
+      "en": "Historical maps can be inaccurate or copyrighted."
+    }
+  },
+  {
+    "id": "013",
+    "category": "history",
+    "title": {
+      "zh": "历史证词分歧图",
+      "en": "The Testimony Map"
+    },
+    "summary": {
+      "zh": "汇集同一事件的大量见证材料，逐句对照并跨来源追查矛盾，分离观察、传闻和后来解释。",
+      "en": "Cross-check extensive witness accounts passage by passage to separate observations, hearsay and later interpretation."
+    },
+    "steps": {
+      "zh": [
+        "搜集可追溯证词",
+        "逐条标注观点与距离",
+        "绘制共识和冲突"
+      ],
+      "en": [
+        "Collect traceable accounts",
+        "Label perspective and proximity",
+        "Map agreement and conflict"
+      ]
+    },
+    "reality": {
+      "zh": "史料缺失不代表事实不存在；保留不确定性。",
+      "en": "Missing sources don't prove absence; preserve uncertainty."
+    }
+  },
+  {
+    "id": "014",
+    "category": "history",
+    "title": {
+      "zh": "古物的一生",
+      "en": "Biography of an Object"
+    },
+    "summary": {
+      "zh": "跨馆藏、档案与历史研究递归追踪每一个线索，把一件展品的生命史展开成有证据的多种可能路线。",
+      "en": "Follow clues recursively across collections, archives and scholarship to build alternative documented lifelines for an object."
+    },
+    "steps": {
+      "zh": [
+        "输入馆藏编号",
+        "串联馆藏和研究档案",
+        "画出有出处的流转图"
+      ],
+      "en": [
+        "Enter the collection ID",
+        "Link catalogues and research records",
+        "Draw a sourced provenance map"
+      ]
+    },
+    "reality": {
+      "zh": "物品来源有空白时明确标记，不臆造所有权。",
+      "en": "Mark provenance gaps rather than inventing ownership."
+    }
+  },
+  {
+    "id": "015",
+    "category": "history",
+    "title": {
+      "zh": "会消失的职业",
+      "en": "Vanished Professions"
+    },
+    "summary": {
+      "zh": "建立一个庞大的消失职业群像：逐个从旧手册推演日常任务，再对照劳作、材料与生活成本。",
+      "en": "Reconstruct a vast gallery of extinct trades by tracing tasks from old manuals and comparing labor, materials and living costs."
+    },
+    "steps": {
+      "zh": [
+        "选职业与时期",
+        "查旧手册和图像",
+        "制作互动工作日档案"
+      ],
+      "en": [
+        "Choose a trade and era",
+        "Consult old manuals and images",
+        "Build an interactive workday"
+      ]
+    },
+    "reality": {
+      "zh": "虚构角色须与真实史料分开标注。",
+      "en": "Label fictional composites separately from historical sources."
+    }
+  },
+  {
+    "id": "016",
+    "category": "history",
+    "title": {
+      "zh": "古文翻译显微镜",
+      "en": "Translation Microscope"
+    },
+    "summary": {
+      "zh": "为同一句古文穷尽多个可能语法与词义分支，跨章节验证，再展示每条不同译法的证据代价。",
+      "en": "Explore many plausible grammatical and semantic readings across a text, displaying the evidence and trade-offs of translation choices."
+    },
+    "steps": {
+      "zh": [
+        "选公版文本",
+        "分析词义和上下文",
+        "标记译法差异与出处"
+      ],
+      "en": [
+        "Choose a public-domain text",
+        "Analyze words and context",
+        "Mark translation differences and sources"
+      ]
+    },
+    "reality": {
+      "zh": "不复制受保护译本；疑难句交专家。",
+      "en": "Do not reproduce protected translations; defer disputed readings to experts."
+    }
+  },
+  {
+    "id": "017",
+    "category": "history",
+    "title": {
+      "zh": "没有发生的转折点",
+      "en": "The Road Not Taken"
+    },
+    "summary": {
+      "zh": "构建递归的反事实历史情景树：每个改变一层假设，都继续比较后果、证据与矛盾。",
+      "en": "Build a recursive tree of bounded counterfactuals, tracking consequences, evidence and contradictions at every branch."
+    },
+    "steps": {
+      "zh": [
+        "确定真实起点",
+        "列出假设与因果关系",
+        "对比情景并标明虚构"
+      ],
+      "en": [
+        "Establish the documented baseline",
+        "List assumptions and causal links",
+        "Compare explicitly fictional scenarios"
+      ]
+    },
+    "reality": {
+      "zh": "反事实不是历史事实，更不是准确预测。",
+      "en": "Counterfactuals aren't historical facts or accurate predictions."
+    }
+  },
+  {
+    "id": "018",
+    "category": "history",
+    "title": {
+      "zh": "物价时间机器",
+      "en": "The Price Time Machine"
+    },
+    "summary": {
+      "zh": "跨年代大量对照工资、食物、住房和商品质量记录，为不同人群构造多套可比较生活篮子。",
+      "en": "Compare wages, food, housing and quality records across eras to build many documented consumption baskets."
+    },
+    "steps": {
+      "zh": [
+        "选时代与社会群体",
+        "整理可比账本数据",
+        "比较真实生活篮子"
+      ],
+      "en": [
+        "Select an era and social group",
+        "Collect comparable price records",
+        "Compare a documented basket of goods"
+      ]
+    },
+    "reality": {
+      "zh": "消费质量、货币制度和阶层差异限制比较。",
+      "en": "Quality, currency systems and class differences limit comparability."
+    }
+  },
+  {
+    "id": "019",
+    "category": "history",
+    "title": {
+      "zh": "城市命名考古",
+      "en": "Name Archaeology"
+    },
+    "summary": {
+      "zh": "对整座城市的地名库逐一追索最早文献、异名与历代地图，发现命名背后的长期变化。",
+      "en": "Trace early records, variants and historical maps for an entire city's place-name catalogue."
+    },
+    "steps": {
+      "zh": [
+        "选一组公开地名",
+        "对照地图和地方志",
+        "制作有证据的词源展览"
+      ],
+      "en": [
+        "Select public place names",
+        "Compare maps and local archives",
+        "Build an evidence-backed etymology exhibit"
+      ]
+    },
+    "reality": {
+      "zh": "民间传说不等于词源证据；标记争议。",
+      "en": "Folklore isn't etymological evidence; mark contested origins."
+    }
+  },
+  {
+    "id": "020",
+    "category": "history",
+    "title": {
+      "zh": "记忆的物件口述史",
+      "en": "Objects That Remember"
+    },
+    "summary": {
+      "zh": "汇总数十年经同意的家庭口述和旧物，持续交叉核对不同人的记忆及时间差异，形成可修正的档案。",
+      "en": "Cross-check decades of consented family testimony and artifacts to build an editable record of overlapping memories."
+    },
+    "steps": {
+      "zh": [
+        "征得参与者同意",
+        "整理照片与口述日期",
+        "回访确认并导出档案"
+      ],
+      "en": [
+        "Obtain participant consent",
+        "Organize photos and interview dates",
+        "Confirm with contributors and export"
+      ]
+    },
+    "reality": {
+      "zh": "家庭隐私默认本地，仅经同意分享。",
+      "en": "Keep family history private by default; share only with consent."
+    }
+  },
+  {
+    "id": "021",
+    "category": "learning",
+    "title": {
+      "zh": "错因地图",
+      "en": "Mistake Atlas"
+    },
+    "summary": {
+      "zh": "不只收集错题，而是横跨多年练习逐条比较错误模式，反复测试不同错因假设，形成个人知识图。",
+      "en": "Compare mistakes across years of practice, test competing explanations, and map individual concept gaps."
+    },
+    "steps": {
+      "zh": [
+        "导入自己做过的题",
+        "归纳错误推理模式",
+        "生成针对性复习挑战"
+      ],
+      "en": [
+        "Import your completed exercises",
+        "Classify reasoning patterns",
+        "Generate targeted retrieval challenges"
+      ]
+    },
+    "reality": {
+      "zh": "错因只能作为假设；请学习者确认。",
+      "en": "Inferred causes are tentative; let the learner confirm them."
+    }
+  },
+  {
+    "id": "022",
+    "category": "learning",
+    "title": {
+      "zh": "苏格拉底迷宫",
+      "en": "Socratic Maze"
+    },
+    "summary": {
+      "zh": "为每个学习者实时探索大量不同追问分支，让一项错误也能形成完全不同、可回溯的发现路径。",
+      "en": "Explore many follow-up branches for each learner so even a wrong answer leads to a unique, traceable discovery path."
+    },
+    "steps": {
+      "zh": [
+        "选择学习目标",
+        "设计分支追问",
+        "记录推理路径并总结"
+      ],
+      "en": [
+        "Choose a learning objective",
+        "Create branching questions",
+        "Record and summarize the reasoning path"
+      ]
+    },
+    "reality": {
+      "zh": "题目与答案需按可靠教材校验。",
+      "en": "Check questions and answers against reliable teaching materials."
+    }
+  },
+  {
+    "id": "023",
+    "category": "learning",
+    "title": {
+      "zh": "知识的百种比喻",
+      "en": "One Idea, a Hundred Analogies"
+    },
+    "summary": {
+      "zh": "为抽象概念生成并筛选大量跨料理、建筑、运动等领域的比喻，逐一推理验证类比失效边界。",
+      "en": "Generate and compare many cross-domain analogies, explicitly reasoning through where each breaks."
+    },
+    "steps": {
+      "zh": [
+        "选择难懂概念",
+        "生成跨领域类比",
+        "检验并标注各自边界"
+      ],
+      "en": [
+        "Choose a difficult concept",
+        "Generate cross-domain analogies",
+        "Test and label their limitations"
+      ]
+    },
+    "reality": {
+      "zh": "生动比喻不等于正确解释。",
+      "en": "A vivid analogy isn't necessarily an accurate explanation."
+    }
+  },
+  {
+    "id": "024",
+    "category": "learning",
+    "title": {
+      "zh": "分层读书器",
+      "en": "Layered Reader"
+    },
+    "summary": {
+      "zh": "为巨大授权阅读库构建多层知识图，连续连接概念、论证、反例和原文证据，按每个人的疑惑重组阅读。",
+      "en": "Map concepts, arguments, counterexamples and source evidence across a large authorized reading library, reorganizing it around each reader's questions."
+    },
+    "steps": {
+      "zh": [
+        "输入有权读取的文档",
+        "构建可展开知识层",
+        "链接原段落并自测"
+      ],
+      "en": [
+        "Import permitted documents",
+        "Build expandable knowledge layers",
+        "Link passages and test understanding"
+      ]
+    },
+    "reality": {
+      "zh": "摘要必须可追溯；原文仍需读。",
+      "en": "Summaries must be traceable; the original still matters."
+    }
+  },
+  {
+    "id": "025",
+    "category": "learning",
+    "title": {
+      "zh": "未来的我来出题",
+      "en": "Future-Me Quizzes"
+    },
+    "summary": {
+      "zh": "把多年所学持续转成不同间隔、难度和角度的复习题，按每次答错的原因迭代个人记忆实验。",
+      "en": "Turn years of learning into adaptive retrieval queries of varying intervals and difficulty, iterating from each mistake."
+    },
+    "steps": {
+      "zh": [
+        "记录今日所学",
+        "生成分阶段记忆题",
+        "根据表现调整下次复习"
+      ],
+      "en": [
+        "Record today's learning",
+        "Generate staged retrieval questions",
+        "Adjust review dates from performance"
+      ]
+    },
+    "reality": {
+      "zh": "学习成效需实测；频率由用户决定。",
+      "en": "Measure learning outcomes; let users choose the cadence."
+    }
+  },
+  {
+    "id": "026",
+    "category": "learning",
+    "title": {
+      "zh": "一分钟知识剧场",
+      "en": "Minute-Sized Knowledge Theater"
+    },
+    "summary": {
+      "zh": "为大量定理生成各不相同的微故事、图解和互动假设，并根据不同学习者的误解不断更改解释路线。",
+      "en": "Explore different tiny stories, diagrams and interactive hypotheses for a large body of concepts, adapting explanations to misconceptions."
+    },
+    "steps": {
+      "zh": [
+        "选定可核验结论",
+        "设计故事和图解",
+        "生成三选一互动题"
+      ],
+      "en": [
+        "Choose a verifiable concept",
+        "Design a story and diagram",
+        "Create an interactive three-choice quiz"
+      ]
+    },
+    "reality": {
+      "zh": "故事可为假设例子，不能杜撰史实。",
+      "en": "Illustrative stories may be fictional; historical claims may not."
+    }
+  },
+  {
+    "id": "027",
+    "category": "learning",
+    "title": {
+      "zh": "技能阶梯地图",
+      "en": "Skill Staircase"
+    },
+    "summary": {
+      "zh": "面对许多相互依赖的技能，为每位学习者生成和测试不同前置路径，按实际表现不断重排阶梯。",
+      "en": "Explore and test pathways through interconnected skills, continually rearranging prerequisites for each learner."
+    },
+    "steps": {
+      "zh": [
+        "诊断自报能力与样例",
+        "拆成前置技能",
+        "安排练习与通过标准"
+      ],
+      "en": [
+        "Assess self-reported skills and samples",
+        "Map prerequisites",
+        "Schedule practice and mastery checks"
+      ]
+    },
+    "reality": {
+      "zh": "自评不等于专业认证；明确考核标准。",
+      "en": "Self-assessment isn't certification; define mastery criteria."
+    }
+  },
+  {
+    "id": "028",
+    "category": "learning",
+    "title": {
+      "zh": "语言错译侦探",
+      "en": "Translation Detective"
+    },
+    "summary": {
+      "zh": "让同一个表达在海量合法语料中的不同场景对照，构造个人错误模式的专属辨义练习。",
+      "en": "Contrast expressions across extensive permitted language corpora to build exercises around personal errors."
+    },
+    "steps": {
+      "zh": [
+        "选择学习场景",
+        "构造三种合理表达",
+        "对照语料解释差异"
+      ],
+      "en": [
+        "Choose a learning context",
+        "Construct three plausible expressions",
+        "Explain differences using language corpora"
+      ]
+    },
+    "reality": {
+      "zh": "方言和口语需母语者核对，不把单一表达当唯一答案。",
+      "en": "Have native speakers check usage; don't assume one wording is uniquely right."
+    }
+  },
+  {
+    "id": "029",
+    "category": "learning",
+    "title": {
+      "zh": "反例训练营",
+      "en": "Counterexample Camp"
+    },
+    "summary": {
+      "zh": "每当学习者形成一个新规则，就持续搜索不同类别的潜在反例，直到找到可验证的边界条件。",
+      "en": "Continuously explore diverse classes of potential counterexamples against each new rule to identify verifiable limits."
+    },
+    "steps": {
+      "zh": [
+        "输入当前理解",
+        "生成候选反例",
+        "验证并修订规则"
+      ],
+      "en": [
+        "State the current understanding",
+        "Propose counterexamples",
+        "Verify and revise the rule"
+      ]
+    },
+    "reality": {
+      "zh": "数学反例要严格证明；经验类反例需要数据。",
+      "en": "Prove mathematical counterexamples; use data for empirical ones."
+    }
+  },
+  {
+    "id": "030",
+    "category": "learning",
+    "title": {
+      "zh": "让知识迁移",
+      "en": "Transfer the Skill"
+    },
+    "summary": {
+      "zh": "把同一技能映射到大量不相似领域，反复挑选真实可验证的迁移练习，区分本质理解和套路。",
+      "en": "Map a skill across diverse domains, repeatedly selecting verifiable transfer exercises to distinguish understanding from rote procedures."
+    },
+    "steps": {
+      "zh": [
+        "选择原技能与新场景",
+        "生成迁移任务",
+        "比较失败点和适用条件"
+      ],
+      "en": [
+        "Choose a skill and new setting",
+        "Create a transfer task",
+        "Compare failure points and assumptions"
+      ]
+    },
+    "reality": {
+      "zh": "迁移需要验证；相似表面不能证明同一机制。",
+      "en": "Validate transfer; superficial similarity doesn't establish the same mechanism."
+    }
+  },
+  {
+    "id": "031",
+    "category": "software",
+    "title": {
+      "zh": "一人拥有整支架构委员会",
+      "en": "A Software Architecture Assembly"
+    },
+    "summary": {
+      "zh": "让上百种独立设计、审计和反例在动工前竞争，最后保留可解释的方案证据。",
+      "en": "Put hundreds of independently proposed designs and adversarial reviews in competition before committing to an architecture."
+    },
+    "steps": {
+      "zh": [
+        "明确需求与硬约束",
+        "并行构造并淘汰方案",
+        "比较测试、风险及决策记录"
+      ],
+      "en": [
+        "Set requirements and hard constraints",
+        "Explore and eliminate designs in parallel",
+        "Compare tests, risks and decision records"
+      ]
+    },
+    "reality": {
+      "zh": "推理预算不能代替真实负载测试，也不保证最优解。",
+      "en": "Reasoning budget cannot replace load tests or guarantee an optimum."
+    }
+  },
+  {
+    "id": "032",
+    "category": "software",
+    "title": {
+      "zh": "补丁宇宙",
+      "en": "Patch Universe"
+    },
+    "summary": {
+      "zh": "对同一故障探索大量互异补丁，验证每种可能修复对整个项目的影响。",
+      "en": "Explore a universe of independent fixes for one bug and test their system-wide consequences."
+    },
+    "steps": {
+      "zh": [
+        "冻结可复现故障",
+        "在隔离分支并行构造补丁",
+        "跑回归并审查最小改动"
+      ],
+      "en": [
+        "Freeze a reproducible failure",
+        "Build alternative patches in isolated branches",
+        "Run regression checks and review minimal changes"
+      ]
+    },
+    "reality": {
+      "zh": "执行需要实际算力、代码授权；不自动合并。",
+      "en": "Execution needs real compute and code access; no automatic merge."
+    }
+  },
+  {
+    "id": "033",
+    "category": "software",
+    "title": {
+      "zh": "边角场景千面镜",
+      "en": "Edge-Case Kaleidoscope"
+    },
+    "summary": {
+      "zh": "把产品功能放进成千种设备、语言、权限和异常组合中，逐层缩小最危险盲区。",
+      "en": "Explore thousands of device, locale, permission and failure combinations to expose critical blind spots."
+    },
+    "steps": {
+      "zh": [
+        "建立功能状态空间",
+        "生成分层组合测试",
+        "真实执行优先案例并复盘"
+      ],
+      "en": [
+        "Model the product state space",
+        "Generate stratified combinations",
+        "Execute priority cases and analyze failures"
+      ]
+    },
+    "reality": {
+      "zh": "组合爆炸不能完全穷尽，实机和服务权限仍有限。",
+      "en": "Combinatorial spaces can't be exhausted; devices and permissions remain finite."
+    }
+  },
+  {
+    "id": "034",
+    "category": "software",
+    "title": {
+      "zh": "遗留代码考古学",
+      "en": "Legacy Code Archaeology"
+    },
+    "summary": {
+      "zh": "为庞大代码库中的每个隐式约定连起历史提交、测试和调用链，形成可更新的知识地图。",
+      "en": "Connect implicit conventions across a huge codebase to commits, tests and call chains in a continuously maintained map."
+    },
+    "steps": {
+      "zh": [
+        "索引授权代码与历史",
+        "交叉验证依赖及行为",
+        "输出带证据的演化知识图"
+      ],
+      "en": [
+        "Index authorized code and history",
+        "Cross-check dependencies and behavior",
+        "Build an evidence-linked evolution map"
+      ]
+    },
+    "reality": {
+      "zh": "私有代码仅在许可环境处理，不读无权访问的历史。",
+      "en": "Process private code only in approved environments."
+    }
+  },
+  {
+    "id": "035",
+    "category": "software",
+    "title": {
+      "zh": "数据迁移的平行宇宙",
+      "en": "Migration Multiverse"
+    },
+    "summary": {
+      "zh": "预演不同版本、故障中断和回滚次序，找出平常只在事故后才看到的兼容性断裂。",
+      "en": "Explore alternative versions, interruptions and rollbacks to identify compatibility failures before a migration."
+    },
+    "steps": {
+      "zh": [
+        "复制脱敏数据快照",
+        "模拟组合状态与中断",
+        "校验不变量及恢复程序"
+      ],
+      "en": [
+        "Create a sanitized test snapshot",
+        "Simulate state and interruption combinations",
+        "Verify invariants and recovery"
+      ]
+    },
+    "reality": {
+      "zh": "仅在隔离环境测试；生产数据变动需审批。",
+      "en": "Test in isolation; production changes require approval."
+    }
+  },
+  {
+    "id": "036",
+    "category": "software",
+    "title": {
+      "zh": "永不结束的可访问性评审",
+      "en": "Accessibility Review Loop"
+    },
+    "summary": {
+      "zh": "为每个页面持续生成键盘、读屏、低视力和不同语言场景，迭代降低障碍。",
+      "en": "Continually explore keyboard, screen-reader, low-vision and language scenarios for every page."
+    },
+    "steps": {
+      "zh": [
+        "建立真实可访问性规则",
+        "生成状态级检查清单",
+        "结合实测反馈反复改进"
+      ],
+      "en": [
+        "Set accessibility standards",
+        "Generate state-level checks",
+        "Iterate using actual testing feedback"
+      ]
+    },
+    "reality": {
+      "zh": "模拟不能替代真实障碍用户参与；不可宣称绝对合规。",
+      "en": "Simulation cannot replace disabled participants or guarantee compliance."
+    }
+  },
+  {
+    "id": "037",
+    "category": "software",
+    "title": {
+      "zh": "依赖替换沙盒",
+      "en": "Dependency Swap Sandbox"
+    },
+    "summary": {
+      "zh": "让项目依赖的多种替代路径在同一兼容性矩阵下竞争，而不是凭流行度选库。",
+      "en": "Pit alternative dependencies against the same compatibility matrix instead of choosing by popularity."
+    },
+    "steps": {
+      "zh": [
+        "锁定当前行为",
+        "隔离验证候选替代品",
+        "比较维护成本与许可风险"
+      ],
+      "en": [
+        "Freeze current behavior",
+        "Test replacement candidates in isolation",
+        "Compare maintenance and license risks"
+      ]
+    },
+    "reality": {
+      "zh": "下载运行外部代码须确认来源和权限。",
+      "en": "Verify origin and permission before downloading or running external code."
+    }
+  },
+  {
+    "id": "038",
+    "category": "software",
+    "title": {
+      "zh": "自带解释的每一个报错",
+      "en": "Every Error Explained"
+    },
+    "summary": {
+      "zh": "针对大型应用每条错误路径，预先模拟上下文与用户任务，生成干净清楚的恢复提示。",
+      "en": "Precompute contextual recovery guidance for error paths throughout a complex application."
+    },
+    "steps": {
+      "zh": [
+        "整理错误码与状态机",
+        "模拟不同故障上下文",
+        "测试恢复文案与可操作性"
+      ],
+      "en": [
+        "Catalogue error codes and states",
+        "Explore failure contexts",
+        "Test recovery copy and actionability"
+      ]
+    },
+    "reality": {
+      "zh": "提示不得泄露敏感日志或假装操作成功。",
+      "en": "Never leak sensitive logs or falsely imply an operation succeeded."
+    }
+  },
+  {
+    "id": "039",
+    "category": "software",
+    "title": {
+      "zh": "跨语言行为等价挑战",
+      "en": "Behavioral Porting Challenge"
+    },
+    "summary": {
+      "zh": "迁移整个项目时为每个可见行为和边界条件构造对照证明，而不是单纯翻译语法。",
+      "en": "Port software by testing behavioral equivalence across visible outcomes and edge cases, rather than translating syntax."
+    },
+    "steps": {
+      "zh": [
+        "记录原系统行为",
+        "生成语言间对照实现",
+        "运行差异测试与审查"
+      ],
+      "en": [
+        "Capture baseline behavior",
+        "Generate target-language implementations",
+        "Run differential tests and reviews"
+      ]
+    },
+    "reality": {
+      "zh": "复杂系统无法完整证明等价；未覆盖行为须注明。",
+      "en": "Complete equivalence may be impractical; label untested behavior."
+    }
+  },
+  {
+    "id": "040",
+    "category": "software",
+    "title": {
+      "zh": "产品需求反例矿",
+      "en": "Requirements Counterexample Mine"
+    },
+    "summary": {
+      "zh": "用极大规模的角色、约束与时序组合在开发前寻找规格矛盾和歧义。",
+      "en": "Mine role, constraint and timing combinations for contradictory specifications before development."
+    },
+    "steps": {
+      "zh": [
+        "提取明确规范",
+        "系统化生成反例",
+        "由团队确认取舍并更新验收"
+      ],
+      "en": [
+        "Extract explicit specifications",
+        "Systematically generate counterexamples",
+        "Have the team resolve trade-offs and update acceptance criteria"
+      ]
+    },
+    "reality": {
+      "zh": "用户偏好不是模型可擅自裁决的事实。",
+      "en": "The model cannot decide stakeholder preferences unilaterally."
+    }
+  },
+  {
+    "id": "041",
+    "category": "creativity",
+    "title": {
+      "zh": "一万个故事的分岔",
+      "en": "Ten Thousand Story Branches"
+    },
+    "summary": {
+      "zh": "让一颗故事种子生长成庞大的叙事树，探索主题与人物选择的连锁后果。",
+      "en": "Grow one story seed into a vast branching narrative of choices and consequences."
+    },
+    "steps": {
+      "zh": [
+        "确定原创世界规则",
+        "并行探索不同情节后果",
+        "挑选连贯路线由作者改写"
+      ],
+      "en": [
+        "Define original world rules",
+        "Explore narrative consequences in parallel",
+        "Select coherent routes for author revision"
+      ]
+    },
+    "reality": {
+      "zh": "不抄袭受保护故事；作者掌控最终文本。",
+      "en": "Do not copy protected stories; the author controls the final text."
+    }
+  },
+  {
+    "id": "042",
+    "category": "creativity",
+    "title": {
+      "zh": "千年世界设定",
+      "en": "A Thousand-Year Fictional World"
+    },
+    "summary": {
+      "zh": "让虚构城市在创作中经历多个世纪，追踪语言、建筑、资源与习俗的长期变化。",
+      "en": "Maintain a fictional city across centuries, tracing changes in language, buildings, resources and customs."
+    },
+    "steps": {
+      "zh": [
+        "建立世界初始约束",
+        "逐年代推演并检查一致性",
+        "用地图与年表展示"
+      ],
+      "en": [
+        "Establish world constraints",
+        "Evolve and check them era by era",
+        "Show maps and timelines"
+      ]
+    },
+    "reality": {
+      "zh": "这是一种虚构模拟，不是现实社会预测。",
+      "en": "This is fictional simulation, not social prediction."
+    }
+  },
+  {
+    "id": "043",
+    "category": "creativity",
+    "title": {
+      "zh": "形式实验室",
+      "en": "Form Laboratory"
+    },
+    "summary": {
+      "zh": "同一个原创概念以成千种构图、材料和抽象约束展开，发现难以靠一次灵感到达的表现。",
+      "en": "Explore thousands of compositions, materials and constraints for one original concept."
+    },
+    "steps": {
+      "zh": [
+        "写出形式约束",
+        "生成多维设计草图",
+        "聚类并挑选可制作方案"
+      ],
+      "en": [
+        "Define formal constraints",
+        "Generate multidimensional sketches",
+        "Cluster and select producible designs"
+      ]
+    },
+    "reality": {
+      "zh": "实际图像制作仍需算力与版权检查。",
+      "en": "Image production still needs compute and rights checks."
+    }
+  },
+  {
+    "id": "044",
+    "category": "creativity",
+    "title": {
+      "zh": "每个角色的独立人生",
+      "en": "Every Character Has a Life"
+    },
+    "summary": {
+      "zh": "为故事中的边缘角色持续推演与主线交汇前后的生活，避免角色只为情节而存在。",
+      "en": "Develop the off-screen lives of peripheral characters and their intersections with the main plot."
+    },
+    "steps": {
+      "zh": [
+        "定义角色自主目标",
+        "并行模拟各条时间线",
+        "核对人物动机及冲突"
+      ],
+      "en": [
+        "Define independent character goals",
+        "Explore their timelines in parallel",
+        "Check motivations and conflicts"
+      ]
+    },
+    "reality": {
+      "zh": "微观叙事必须标明虚构；作者选择保留内容。",
+      "en": "Micro-narratives are fiction; the author decides what remains."
+    }
+  },
+  {
+    "id": "045",
+    "category": "creativity",
+    "title": {
+      "zh": "叙事矛盾侦探社",
+      "en": "Continuity Detective Agency"
+    },
+    "summary": {
+      "zh": "把跨卷小说的每个物件、时间、承诺与秘密都转成可追溯图谱，持续寻找矛盾。",
+      "en": "Track objects, dates, promises and secrets across an entire series to detect continuity problems."
+    },
+    "steps": {
+      "zh": [
+        "导入原创或授权手稿",
+        "构建事件与关系图",
+        "报告冲突和受影响章节"
+      ],
+      "en": [
+        "Import original or authorized manuscripts",
+        "Build event and relation graphs",
+        "Report contradictions and affected chapters"
+      ]
+    },
+    "reality": {
+      "zh": "同名实体易混淆，修改需创作者确认。",
+      "en": "Entity resolution can fail; creators approve changes."
+    }
+  },
+  {
+    "id": "046",
+    "category": "creativity",
+    "title": {
+      "zh": "无限展览架",
+      "en": "The Infinite Exhibition"
+    },
+    "summary": {
+      "zh": "为一个主题策划多套完全不同的展览，逐个推演参观者路径、理解层次和空间约束。",
+      "en": "Curate radically different exhibitions around one theme and explore visitor pathways and constraints."
+    },
+    "steps": {
+      "zh": [
+        "选馆藏授权与场地",
+        "比较多种策展叙事",
+        "测试动线和解释层次"
+      ],
+      "en": [
+        "Select cleared collections and venue",
+        "Compare curatorial narratives",
+        "Test circulation and interpretive layers"
+      ]
+    },
+    "reality": {
+      "zh": "实际展品权限、场地和安全评估仍必需。",
+      "en": "Real venue, collection permissions and safety review are still required."
+    }
+  },
+  {
+    "id": "047",
+    "category": "creativity",
+    "title": {
+      "zh": "游戏之外的故事拼图",
+      "en": "Story Mosaic"
+    },
+    "summary": {
+      "zh": "把同一原创主题拆成书信、地图、采访和档案碎片，穷举可理解的拼接顺序。",
+      "en": "Break an original theme into letters, maps, interviews and documents, exploring coherent assembly orders."
+    },
+    "steps": {
+      "zh": [
+        "写出核心世界信息",
+        "生成互补叙事碎片",
+        "检验多种阅读顺序"
+      ],
+      "en": [
+        "Define the core world information",
+        "Create complementary story fragments",
+        "Test multiple reading orders"
+      ]
+    },
+    "reality": {
+      "zh": "材料应原创并有清晰虚构标识。",
+      "en": "Materials should be original and clearly labeled as fiction."
+    }
+  },
+  {
+    "id": "048",
+    "category": "creativity",
+    "title": {
+      "zh": "无限工坊配方",
+      "en": "Workshop Material Lab"
+    },
+    "summary": {
+      "zh": "将一件设计在众多合规材料、加工方式和连接结构中展开，寻找最合适的制作版本。",
+      "en": "Explore a broad range of safe materials, fabrication methods and joints for one design."
+    },
+    "steps": {
+      "zh": [
+        "确定尺寸和用途",
+        "组合可行工艺",
+        "比较样件成本与实测耐久"
+      ],
+      "en": [
+        "Set dimensions and purpose",
+        "Combine feasible processes",
+        "Compare sample costs and tested durability"
+      ]
+    },
+    "reality": {
+      "zh": "结构安全、设备资质与真实材料供应不可省略。",
+      "en": "Structural safety, equipment competence and material availability still matter."
+    }
+  },
+  {
+    "id": "049",
+    "category": "creativity",
+    "title": {
+      "zh": "创意相撞引擎",
+      "en": "Creative Collision Engine"
+    },
+    "summary": {
+      "zh": "让自己的全部授权灵感跨越年份与领域相撞，从大量不显眼组合中筛选原创概念。",
+      "en": "Cross-pollinate all your authorized ideas across years and fields to surface less obvious original concepts."
+    },
+    "steps": {
+      "zh": [
+        "导入自己选定的灵感",
+        "探索远距离概念组合",
+        "依据独特性和可行性复选"
+      ],
+      "en": [
+        "Import chosen personal ideas",
+        "Explore distant concept combinations",
+        "Shortlist by originality and feasibility"
+      ]
+    },
+    "reality": {
+      "zh": "不上传未授权笔记；新颖性需检索与验证。",
+      "en": "Don't upload unauthorized notes; verify novelty separately."
+    }
+  },
+  {
+    "id": "050",
+    "category": "creativity",
+    "title": {
+      "zh": "每种结局的导演剪辑",
+      "en": "A Director's Cut for Every Ending"
+    },
+    "summary": {
+      "zh": "为原创短片穷举多种镜头逻辑、节奏与结局，从理解效果而非凭直觉决定剪辑。",
+      "en": "Explore many edit structures, rhythms and endings for an original short film, comparing comprehension."
+    },
+    "steps": {
+      "zh": [
+        "选定合法素材与叙事目标",
+        "生成可比较的剪辑方案",
+        "向真实小组试映后复选"
+      ],
+      "en": [
+        "Select cleared footage and story goals",
+        "Generate comparable editing plans",
+        "Screen selected cuts with real viewers"
+      ]
+    },
+    "reality": {
+      "zh": "不得使用未获授权的素材或音乐；情感反应需实测。",
+      "en": "Use cleared footage and music; measure real audience responses."
+    }
+  },
+  {
+    "id": "051",
+    "category": "work",
+    "title": {
+      "zh": "不会遗忘的决策日志",
+      "en": "A Decision Journal That Never Forgets"
+    },
+    "summary": {
+      "zh": "长期追踪自愿记录的预测、理由、反例和结果，形成跨年校准报告。",
+      "en": "Follow voluntary predictions, evidence, counterarguments and outcomes over years to report forecasting calibration."
+    },
+    "steps": {
+      "zh": [
+        "记录可检验预测",
+        "持续匹配实际结果",
+        "分领域比较置信度和误差"
+      ],
+      "en": [
+        "Record testable predictions",
+        "Match them to outcomes over time",
+        "Compare confidence and error by domain"
+      ]
+    },
+    "reality": {
+      "zh": "结果来源必须可靠；不是性格或能力的全面评价。",
+      "en": "Outcomes need reliable sources; this isn't a comprehensive ability assessment."
+    }
+  },
+  {
+    "id": "052",
+    "category": "work",
+    "title": {
+      "zh": "提案压力测试场",
+      "en": "Proposal Stress-Test Arena"
+    },
+    "summary": {
+      "zh": "在提案落地前并行构建利益相关方的多种反应与约束，发现谈判开始后才暴露的冲突。",
+      "en": "Explore diverse stakeholder responses and constraints before a proposal is implemented."
+    },
+    "steps": {
+      "zh": [
+        "列出已确认目标与约束",
+        "构造独立反对理由",
+        "形成需真人确认的协商清单"
+      ],
+      "en": [
+        "List confirmed goals and constraints",
+        "Construct independent objections",
+        "Create a negotiation checklist for people to validate"
+      ]
+    },
+    "reality": {
+      "zh": "模型不能代表真实人员作出同意。",
+      "en": "Model-generated viewpoints cannot stand in for people's consent."
+    }
+  },
+  {
+    "id": "053",
+    "category": "work",
+    "title": {
+      "zh": "全球说明书重写工厂",
+      "en": "Documentation Foundry"
+    },
+    "summary": {
+      "zh": "为每个产品版本、地区、角色和能力水平生成针对性的说明，并保持全部版本事实一致。",
+      "en": "Generate documentation variations for product versions, regions, roles and experience levels while preserving a common truth."
+    },
+    "steps": {
+      "zh": [
+        "锁定权威产品规格",
+        "派生多场景说明",
+        "自动对照差异并由人审定"
+      ],
+      "en": [
+        "Lock authoritative product specs",
+        "Derive scenario-specific documentation",
+        "Compare discrepancies and obtain human approval"
+      ]
+    },
+    "reality": {
+      "zh": "规格过时会同步传播错误；必须维护单一权威源。",
+      "en": "Stale specs propagate mistakes; maintain an authoritative source."
+    }
+  },
+  {
+    "id": "054",
+    "category": "work",
+    "title": {
+      "zh": "组织知识迷宫地图",
+      "en": "Institutional Knowledge Map"
+    },
+    "summary": {
+      "zh": "在授权资料中持续追踪流程的前因后果和历史决定，构建可追溯的组织记忆。",
+      "en": "Continually trace the dependencies and history of processes inside authorized organizational material."
+    },
+    "steps": {
+      "zh": [
+        "限定访问权限",
+        "抽取流程与决策依据",
+        "定期核对过期资料和冲突"
+      ],
+      "en": [
+        "Restrict access appropriately",
+        "Extract workflows and rationale",
+        "Regularly check stale or conflicting facts"
+      ]
+    },
+    "reality": {
+      "zh": "遵守访问控制；不把团队私密资料混入公共答案。",
+      "en": "Enforce access controls; never expose confidential team material."
+    }
+  },
+  {
+    "id": "055",
+    "category": "work",
+    "title": {
+      "zh": "每个岗位的沙盘新手村",
+      "en": "Onboarding Sandbox for Every Role"
+    },
+    "summary": {
+      "zh": "为不同工作职责设计大量真实风格的练习情景，按错误路径提供差异化反馈。",
+      "en": "Create realistic practice scenarios for every role, with feedback tailored to each mistake path."
+    },
+    "steps": {
+      "zh": [
+        "导入批准的流程",
+        "构造正常和异常案例",
+        "根据受训者反馈调整"
+      ],
+      "en": [
+        "Import approved workflows",
+        "Build normal and exception scenarios",
+        "Adapt from trainee feedback"
+      ]
+    },
+    "reality": {
+      "zh": "敏感生产系统使用假数据；不能判定劳动表现。",
+      "en": "Use synthetic data for sensitive systems; don't infer job performance."
+    }
+  },
+  {
+    "id": "056",
+    "category": "work",
+    "title": {
+      "zh": "项目失败预演季",
+      "en": "Project Failure Rehearsal"
+    },
+    "summary": {
+      "zh": "把每个关键节点与潜在中断组合成大量故障剧本，持续构造恢复路线。",
+      "en": "Explore large combinations of project milestones and disruptions, rehearsing alternate recovery paths."
+    },
+    "steps": {
+      "zh": [
+        "整理依赖与时间线",
+        "模拟组合中断",
+        "比较恢复成本、风险与负责人"
+      ],
+      "en": [
+        "Map dependencies and timelines",
+        "Explore compound disruptions",
+        "Compare recovery cost, risk and ownership"
+      ]
+    },
+    "reality": {
+      "zh": "概率来自假设，不是保证；负责人选择实际方案。",
+      "en": "Probabilities depend on assumptions; owners choose actual actions."
+    }
+  },
+  {
+    "id": "057",
+    "category": "work",
+    "title": {
+      "zh": "需求全量去重器",
+      "en": "The Request Deduplication Engine"
+    },
+    "summary": {
+      "zh": "让多年、跨语言的产品反馈全量细读而不是只按关键词归类，追踪真正的用户需求。",
+      "en": "Read years of multilingual feedback deeply rather than relying on keyword buckets."
+    },
+    "steps": {
+      "zh": [
+        "导入经同意脱敏的反馈",
+        "建立语义聚类与异议",
+        "人工检查具有代表性的证据"
+      ],
+      "en": [
+        "Import consented, sanitized feedback",
+        "Build semantic clusters and dissent",
+        "Review representative evidence manually"
+      ]
+    },
+    "reality": {
+      "zh": "小众声音不得被大类吞没；隐私留痕须受控。",
+      "en": "Protect minority feedback and control personal data traces."
+    }
+  },
+  {
+    "id": "058",
+    "category": "work",
+    "title": {
+      "zh": "采购替代路径树",
+      "en": "Supply Alternatives Tree"
+    },
+    "summary": {
+      "zh": "为复杂供应链逐层探索合法替代件、地域和物流组合，呈现约束变化后的可选路线。",
+      "en": "Explore compliant substitute components, regions and logistics combinations across a supply chain."
+    },
+    "steps": {
+      "zh": [
+        "录入合法需求与规格",
+        "生成替代路线和冲突图",
+        "依据实时报价与样品验证"
+      ],
+      "en": [
+        "Enter lawful requirements and specs",
+        "Generate alternatives and constraint conflicts",
+        "Verify against current quotes and samples"
+      ]
+    },
+    "reality": {
+      "zh": "不保证实时供货；采购与付款需授权。",
+      "en": "Availability is not guaranteed; purchases require authorization."
+    }
+  },
+  {
+    "id": "059",
+    "category": "work",
+    "title": {
+      "zh": "流程摩擦显微镜",
+      "en": "Workflow Friction Microscope"
+    },
+    "summary": {
+      "zh": "对大型流程的每一步模拟众多角色视角，发现微小等待、返工和认知负担积累之处。",
+      "en": "Investigate each step of a large workflow from many role perspectives to find accumulating friction."
+    },
+    "steps": {
+      "zh": [
+        "获得流程参与者同意",
+        "梳理真实耗时与返工",
+        "并行评价改进方案"
+      ],
+      "en": [
+        "Obtain participant consent",
+        "Map actual delays and rework",
+        "Evaluate improvement paths in parallel"
+      ]
+    },
+    "reality": {
+      "zh": "不进行隐蔽员工监控；建议需人共同评估。",
+      "en": "No covert employee monitoring; evaluate suggestions collectively."
+    }
+  },
+  {
+    "id": "060",
+    "category": "work",
+    "title": {
+      "zh": "合同引用迷宫",
+      "en": "Clause Cross-Reference Maze"
+    },
+    "summary": {
+      "zh": "对经授权的大量协议逐条建立引用网络，寻找同一义务在不同文件中的表述冲突。",
+      "en": "Map clauses across authorized agreements to flag conflicting descriptions of the same obligation."
+    },
+    "steps": {
+      "zh": [
+        "选取授权版本",
+        "标记引用与生效条件",
+        "输出原文证据和待审冲突"
+      ],
+      "en": [
+        "Select authorized versions",
+        "Map references and effective conditions",
+        "Output source evidence and conflicts for review"
+      ]
+    },
+    "reality": {
+      "zh": "不能替代律师；模型不作法律效力结论。",
+      "en": "Not a substitute for a lawyer; don't determine legal enforceability."
+    }
+  },
+  {
+    "id": "061",
+    "category": "life",
+    "title": {
+      "zh": "十万种周末",
+      "en": "A Hundred Thousand Weekends"
+    },
+    "summary": {
+      "zh": "让每个周末由天气、开放时间、预算、步行偏好与精力组合出大量可行版本，再筛选独特的一天。",
+      "en": "Explore a huge set of weekend itineraries constrained by weather, opening hours, budget and energy."
+    },
+    "steps": {
+      "zh": [
+        "输入真实偏好和限制",
+        "大量组合并去除不可行路线",
+        "核对营业和交通后选一条"
+      ],
+      "en": [
+        "Enter real preferences and constraints",
+        "Explore combinations and remove infeasible plans",
+        "Verify hours and transit before choosing"
+      ]
+    },
+    "reality": {
+      "zh": "实时数据、预订和出行体力仍有限。",
+      "en": "Live data, bookings and personal energy remain limited."
+    }
+  },
+  {
+    "id": "062",
+    "category": "life",
+    "title": {
+      "zh": "衣橱的组合宇宙",
+      "en": "Wardrobe Combinatorics"
+    },
+    "summary": {
+      "zh": "用自有衣物构建大量穿搭方案，按场景、洗涤周期与温度持续优化而非不断买新衣。",
+      "en": "Explore outfit combinations from clothes you already own, accounting for occasion, laundry and weather."
+    },
+    "steps": {
+      "zh": [
+        "记录授权衣物照片",
+        "生成适配各情景的组合",
+        "比较真实穿着与反馈"
+      ],
+      "en": [
+        "Record consented wardrobe photos",
+        "Generate context-aware outfits",
+        "Compare against real comfort feedback"
+      ]
+    },
+    "reality": {
+      "zh": "照片与偏好默认私密；不评价体型或审美价值。",
+      "en": "Keep photos and preferences private; don't judge bodies or personal taste."
+    }
+  },
+  {
+    "id": "063",
+    "category": "life",
+    "title": {
+      "zh": "冰箱的零浪费分岔",
+      "en": "The No-Waste Fridge"
+    },
+    "summary": {
+      "zh": "跨越数周为各种食材组合建立食谱树，尽量让易坏食材先被安全使用。",
+      "en": "Explore meal trees across weeks to use perishable ingredients safely and reduce waste."
+    },
+    "steps": {
+      "zh": [
+        "录入库存和有效期",
+        "探索兼容口味与时间的菜单",
+        "按真实食材状况检查和调整"
+      ],
+      "en": [
+        "Enter inventory and dates",
+        "Explore menus fitting tastes and time",
+        "Check actual food condition and adjust"
+      ]
+    },
+    "reality": {
+      "zh": "食品安全与过敏信息必须核实；不建议使用变质食材。",
+      "en": "Verify food safety and allergens; never recommend spoiled ingredients."
+    }
+  },
+  {
+    "id": "064",
+    "category": "life",
+    "title": {
+      "zh": "家里每件物品的传记",
+      "en": "A Biography for Every Possession"
+    },
+    "summary": {
+      "zh": "为每件自愿登记的物品跨越数年重建购买、使用、修理、转赠的多条可能时间线；在海量零散记录中寻找证据而非猜位置。",
+      "en": "Reconstruct years of purchase, use, repair and transfer timelines for every voluntarily catalogued object, searching evidence across scattered records instead of guessing locations."
+    },
+    "steps": {
+      "zh": [
+        "自愿导入物品记录并为资料建立时间戳",
+        "逐个比对矛盾与候选时间线，持续更新证据图",
+        "区分最后确认、推测和完全未知；支持删除"
+      ],
+      "en": [
+        "Voluntarily import time-stamped object records",
+        "Compare conflicting records and alternative timelines, updating the evidence graph",
+        "Separate last-confirmed, inferred and unknown states; allow deletion"
+      ]
+    },
+    "reality": {
+      "zh": "不安装隐蔽摄像或持续监控家庭成员。",
+      "en": "No covert cameras or continuous monitoring of household members."
+    }
+  },
+  {
+    "id": "065",
+    "category": "life",
+    "title": {
+      "zh": "生活节律长周期实验",
+      "en": "Long-Horizon Habit Lab"
+    },
+    "summary": {
+      "zh": "把自愿记录的日常安排进行长期多变量复盘，寻找能亲自尝试的低风险习惯微改。",
+      "en": "Explore long-term patterns in voluntary routines to identify low-risk changes you can test yourself."
+    },
+    "steps": {
+      "zh": [
+        "记下自选生活变量",
+        "比较时间段与混杂因素",
+        "进行小规模自愿实验"
+      ],
+      "en": [
+        "Log chosen routine variables",
+        "Compare periods and confounders",
+        "Try small voluntary experiments"
+      ]
+    },
+    "reality": {
+      "zh": "相关不等于因果；不诊断或替代医疗建议。",
+      "en": "Correlation isn't causation; no diagnosis or replacement of healthcare."
+    }
+  },
+  {
+    "id": "066",
+    "category": "life",
+    "title": {
+      "zh": "搬家方案百万分岔",
+      "en": "The Move Multiverse"
+    },
+    "summary": {
+      "zh": "在可验证信息下同时推演不同地点、通勤方式、预算和家具组合，画出多年生活取舍。",
+      "en": "Explore many location, commute, budget and furniture combinations to compare longer-term housing trade-offs."
+    },
+    "steps": {
+      "zh": [
+        "输入自己的需求",
+        "组合真实候选情景",
+        "核对现场、合同和预算"
+      ],
+      "en": [
+        "Enter personal requirements",
+        "Explore verified candidate scenarios",
+        "Check the place, contract and budget"
+      ]
+    },
+    "reality": {
+      "zh": "房租和法律条件会变化；不得未经同意签约。",
+      "en": "Rent and legal terms can change; no signing without consent."
+    }
+  },
+  {
+    "id": "067",
+    "category": "life",
+    "title": {
+      "zh": "十年家庭时间账",
+      "en": "A Decade of Household Time"
+    },
+    "summary": {
+      "zh": "用共同认可的计划模拟今后长期家务、照护、休息和个人目标的时间冲突，找到可协商安排。",
+      "en": "Explore long-horizon clashes between chores, care, rest and personal goals using mutually agreed schedules."
+    },
+    "steps": {
+      "zh": [
+        "由参与者选择输入",
+        "模拟不同分工和变化",
+        "提出协商方案与复盘节点"
+      ],
+      "en": [
+        "Let participants choose inputs",
+        "Explore alternative schedules and changes",
+        "Propose negotiation options and reviews"
+      ]
+    },
+    "reality": {
+      "zh": "家庭成员必须同意；不监控或评价个人。",
+      "en": "Obtain household consent; don't monitor or grade individuals."
+    }
+  },
+  {
+    "id": "068",
+    "category": "life",
+    "title": {
+      "zh": "旅行的一百万条时间线",
+      "en": "A Million Travel Timelines"
+    },
+    "summary": {
+      "zh": "出发前生成大量复合中断的旅行时间线，再逐个检查真实交通、开放时间与预算；每遇到变化即时重新选择可行方案。",
+      "en": "Generate large numbers of compound travel disruption timelines, check real transport, opening times and budgets, then dynamically choose feasible alternatives as events unfold."
+    },
+    "steps": {
+      "zh": [
+        "建立预订、手续、体力与时间约束",
+        "探索大量延误、天气与同行者需求的组合",
+        "实时核实少量可用候补，交由旅客选择"
+      ],
+      "en": [
+        "Model bookings, documents, energy and time constraints",
+        "Explore many combinations of delays, weather and companions’ needs",
+        "Verify a small set of live options and let travelers choose"
+      ]
+    },
+    "reality": {
+      "zh": "路线与手续需实时核验；不擅自改签。",
+      "en": "Verify routes and requirements live; never rebook without permission."
+    }
+  },
+  {
+    "id": "069",
+    "category": "life",
+    "title": {
+      "zh": "每件家电的未来分支",
+      "en": "The Appliance Care Multiverse"
+    },
+    "summary": {
+      "zh": "对自愿登记设备的手册、维修史、备件与保修逐件建模，长期比较假想故障、保养与更换路径，找出低成本预防方案。",
+      "en": "Model every voluntarily registered appliance across manuals, service history and warranties, then compare long-running hypothetical failure, care and replacement paths."
+    },
+    "steps": {
+      "zh": [
+        "解析各设备可信手册与历史记录",
+        "并行推演不同保养及故障时间组合",
+        "比较成本并列出需要专业人员核实的检查项"
+      ],
+      "en": [
+        "Parse reliable manuals and service histories",
+        "Explore many maintenance and failure timelines in parallel",
+        "Compare cost and flag checks requiring professionals"
+      ]
+    },
+    "reality": {
+      "zh": "电气、燃气等危险维修交专业人员。",
+      "en": "Leave electrical, gas and other hazardous work to professionals."
+    }
+  },
+  {
+    "id": "070",
+    "category": "life",
+    "title": {
+      "zh": "个人兴趣的万条支路",
+      "en": "The Hobby Branching Garden"
+    },
+    "summary": {
+      "zh": "从已有兴趣探索跨学科技能树数千条支路，按实际时间与预算构建尝试路线。",
+      "en": "Explore thousands of cross-disciplinary paths from existing interests under real time and budget limits."
+    },
+    "steps": {
+      "zh": [
+        "列出现有兴趣与限制",
+        "生成跨度不同的新路线",
+        "选择小尝试并根据反馈剪枝"
+      ],
+      "en": [
+        "List interests and constraints",
+        "Explore paths at different distances",
+        "Try a small step and prune from feedback"
+      ]
+    },
+    "reality": {
+      "zh": "体验需要实际资源；推荐不等同于承诺购买。",
+      "en": "Real activities need resources; suggestions aren't purchase commitments."
+    }
+  },
+  {
+    "id": "071",
+    "category": "society",
+    "title": {
+      "zh": "社区共识地图",
+      "en": "Community Consensus Map"
+    },
+    "summary": {
+      "zh": "让数千条自愿参与的意见在同一问题上形成可追溯的共同点、异议与待确认问题，而非票数压倒一切。",
+      "en": "Map agreement, dissent and unresolved questions across thousands of voluntary community contributions."
+    },
+    "steps": {
+      "zh": [
+        "征得参与者同意",
+        "独立归纳主张和证据",
+        "让参与者验证代表性"
+      ],
+      "en": [
+        "Obtain participant consent",
+        "Independently group claims and evidence",
+        "Let participants verify representation"
+      ]
+    },
+    "reality": {
+      "zh": "模型不能代表社区做决定，少数意见应保留。",
+      "en": "Models cannot decide for a community; preserve minority views."
+    }
+  },
+  {
+    "id": "072",
+    "category": "society",
+    "title": {
+      "zh": "城市无障碍路径网",
+      "en": "Accessible Route Universe"
+    },
+    "summary": {
+      "zh": "持续组合坡度、路面、楼梯、电梯和志愿者反馈，为多种出行需要生成可比较路径。",
+      "en": "Combine grades, surfaces, stairs, lifts and volunteer feedback to explore routes for diverse mobility needs."
+    },
+    "steps": {
+      "zh": [
+        "汇总合法公开路线资料",
+        "大量搜索不同约束组合",
+        "由使用者核验现场与维护"
+      ],
+      "en": [
+        "Collect permitted public route data",
+        "Explore diverse constraint combinations",
+        "Verify conditions with real route users"
+      ]
+    },
+    "reality": {
+      "zh": "实际设施会变化；不保证任一路线适合所有人。",
+      "en": "Facilities change; no route is guaranteed for everyone."
+    }
+  },
+  {
+    "id": "073",
+    "category": "society",
+    "title": {
+      "zh": "公共知识活字库",
+      "en": "Living Public Knowledge Library"
+    },
+    "summary": {
+      "zh": "把分散开放知识持续转成不同语言、阅读水平与无障碍格式，保留修订和出处关系。",
+      "en": "Continuously adapt open knowledge across languages, reading levels and accessible formats with traceable revisions."
+    },
+    "steps": {
+      "zh": [
+        "选可复用许可资料",
+        "并行生成多种阅读版本",
+        "对照出处、译审与更新"
+      ],
+      "en": [
+        "Select openly licensed material",
+        "Create multiple reading versions in parallel",
+        "Trace sources, review translations and update"
+      ]
+    },
+    "reality": {
+      "zh": "遵守署名、许可与事实核实。",
+      "en": "Respect attribution, licenses and factual verification."
+    }
+  },
+  {
+    "id": "074",
+    "category": "society",
+    "title": {
+      "zh": "万名志愿者的任务拼图",
+      "en": "The Volunteer Skill Mosaic"
+    },
+    "summary": {
+      "zh": "为大型志愿活动持续搜索大量技能、时间、兴趣与团队组合，模拟任务变动后如何保留公平性与自由选择。",
+      "en": "Continuously explore large skill, availability, interest and team combinations for volunteer programs, modeling task changes while preserving fairness and choice."
+    },
+    "steps": {
+      "zh": [
+        "收集自愿公开的技能与时段，定义公平约束",
+        "探索数千种安排与临时退出的重分配情景",
+        "解释各方案取舍，由组织和志愿者确认"
+      ],
+      "en": [
+        "Collect opt-in skills and availability and define fairness constraints",
+        "Explore thousands of schedules and withdrawal scenarios",
+        "Explain trade-offs and seek confirmation from organizations and volunteers"
+      ]
+    },
+    "reality": {
+      "zh": "不泄露个人联系方式或未经同意分配任务。",
+      "en": "Don't expose contact information or assign tasks without consent."
+    }
+  },
+  {
+    "id": "075",
+    "category": "society",
+    "title": {
+      "zh": "社区修理图谱",
+      "en": "The Repair Commons"
+    },
+    "summary": {
+      "zh": "把大量经过核实的非危险故障、配件替代和维修案例形成共享地图，持续更新经验。",
+      "en": "Build a growing map of verified, safe repairs, compatible parts and lessons learned."
+    },
+    "steps": {
+      "zh": [
+        "整理授权手册与案例",
+        "聚合跨品牌共性",
+        "由维修者验证可复用步骤"
+      ],
+      "en": [
+        "Collect approved manuals and examples",
+        "Find cross-brand patterns",
+        "Have repairers validate reusable steps"
+      ]
+    },
+    "reality": {
+      "zh": "危险电器维修交专业人员，不能绕过安全设施。",
+      "en": "Leave hazardous electrical repairs to professionals; never bypass safeguards."
+    }
+  },
+  {
+    "id": "076",
+    "category": "society",
+    "title": {
+      "zh": "多语言故事桥",
+      "en": "The Story Bridge"
+    },
+    "summary": {
+      "zh": "让一个社区的自愿口述故事通过大量独立翻译、回译和不同语境解释来减少文化误读。",
+      "en": "Reduce misunderstanding in volunteered community stories through parallel translation, back-translation and cultural review."
+    },
+    "steps": {
+      "zh": [
+        "获得讲述者许可",
+        "生成独立译本与回译",
+        "由讲述者和译者确认版本"
+      ],
+      "en": [
+        "Obtain narrator permission",
+        "Produce independent translations and back-translations",
+        "Have narrators and translators confirm"
+      ]
+    },
+    "reality": {
+      "zh": "敏感故事必须允许撤回或限制分享。",
+      "en": "Sensitive stories require withdrawal options and sharing controls."
+    }
+  },
+  {
+    "id": "077",
+    "category": "society",
+    "title": {
+      "zh": "公共空间共创沙盘",
+      "en": "Public Space Co-Design Lab"
+    },
+    "summary": {
+      "zh": "围绕同一场地构造众多步行、休闲、照护和气候情景，让参与者探索方案取舍。",
+      "en": "Explore public-space alternatives under diverse walking, leisure, care and climate scenarios."
+    },
+    "steps": {
+      "zh": [
+        "收集公开资料与居民自愿需求",
+        "模拟不同约束和用途",
+        "展示取舍交公开讨论"
+      ],
+      "en": [
+        "Gather public data and voluntary needs",
+        "Explore contrasting uses and constraints",
+        "Present trade-offs for discussion"
+      ]
+    },
+    "reality": {
+      "zh": "虚拟方案不代表施工批准；需专业规划。",
+      "en": "Virtual designs aren't construction approval; require professional planning."
+    }
+  },
+  {
+    "id": "078",
+    "category": "society",
+    "title": {
+      "zh": "共享物品的百年流转模型",
+      "en": "The Long-Horizon Lending Network"
+    },
+    "summary": {
+      "zh": "在自愿社区模拟大量物品跨年借还、维修、损耗、新购与借用高峰组合，以最少库存满足尽可能多的明确需求。",
+      "en": "Simulate years of lending, repair, wear, purchases and demand peaks across many community-owned objects, minimizing inventory for clearly specified requests."
+    },
+    "steps": {
+      "zh": [
+        "汇总自愿共享的物品、规则与匿名需求",
+        "模拟大量需求波动和损耗情景，检验候选队列",
+        "公开约束和使用结果，所有者自行确认借还"
+      ],
+      "en": [
+        "Gather opt-in inventories, rules and anonymous requests",
+        "Simulate many demand surges and wear scenarios and check candidate queues",
+        "Show constraints and outcomes transparently; owners confirm loans"
+      ]
+    },
+    "reality": {
+      "zh": "勿公开家庭住址；贵重或危险工具另有规则。",
+      "en": "Keep addresses private; apply separate rules to valuable or hazardous tools."
+    }
+  },
+  {
+    "id": "079",
+    "category": "society",
+    "title": {
+      "zh": "公益项目证据账",
+      "en": "The Impact Evidence Ledger"
+    },
+    "summary": {
+      "zh": "把多年公益报告、开支与结果中的可比指标逐一对齐，辨识有支持与缺证据的主张。",
+      "en": "Align comparable metrics across years of nonprofit reports, spending and outcomes to distinguish supported claims from gaps."
+    },
+    "steps": {
+      "zh": [
+        "导入组织授权报告",
+        "对齐指标定义和时间窗口",
+        "生成有出处的比较报告"
+      ],
+      "en": [
+        "Import authorized reports",
+        "Align metric definitions and windows",
+        "Build traceable comparison reports"
+      ]
+    },
+    "reality": {
+      "zh": "复杂影响难以单因归属；不据此评判人的价值。",
+      "en": "Complex impact rarely has one cause; don't infer people's worth."
+    }
+  },
+  {
+    "id": "080",
+    "category": "society",
+    "title": {
+      "zh": "一场分歧的千种理解",
+      "en": "A Thousand Ways to Hear a Disagreement"
+    },
+    "summary": {
+      "zh": "为自愿共享的争议构造大量独立复述与可能误解的分支，逐层检验哪些表达既保留原主张又能减少误读；让当事人掌控最终版本。",
+      "en": "Generate many independent restatements and plausible misunderstanding branches for an opt-in disagreement, checking which preserve each claim while reducing misreadings; participants retain final control."
+    },
+    "steps": {
+      "zh": [
+        "经各方明确许可，标注事实、解释与诉求",
+        "并行产生多轮复述并逐项核对是否曲解原意",
+        "由当事人选择、修改或删除任何版本"
+      ],
+      "en": [
+        "Obtain explicit consent and label facts, interpretations and concerns",
+        "Generate multiple rounds of restatements and check them for distortion",
+        "Let participants select, edit or discard any version"
+      ]
+    },
+    "reality": {
+      "zh": "不得代发内容、冒充或操控他人。",
+      "en": "No unsanctioned messages, impersonation or manipulation."
+    }
+  },
+  {
+    "id": "081",
+    "category": "games",
+    "title": {
+      "zh": "没有尽头的原创密室",
+      "en": "An Endless Original Escape Room"
+    },
+    "summary": {
+      "zh": "每次游玩生成全新的线索链与机关逻辑，同时通过大量求解路径检查唯一解与可达性。",
+      "en": "Generate fresh clue chains and puzzle logic each session, tested against many solution paths for solvability."
+    },
+    "steps": {
+      "zh": [
+        "设定原创谜题语法",
+        "生成并自动求解候选",
+        "实测难度及提示"
+      ],
+      "en": [
+        "Define an original puzzle grammar",
+        "Generate and solve candidates",
+        "Test difficulty and hints"
+      ]
+    },
+    "reality": {
+      "zh": "生成与自动求解仍可能有漏洞；需真人试玩。",
+      "en": "Generators and solvers can fail; use human playtesting."
+    }
+  },
+  {
+    "id": "082",
+    "category": "games",
+    "title": {
+      "zh": "每位玩家的独特世界线",
+      "en": "A Worldline for Every Player"
+    },
+    "summary": {
+      "zh": "从一个原创世界出发，为自愿玩家持续维护独立时间线，使小选择真正影响后续剧情。",
+      "en": "Maintain independent evolving timelines in an original world so small choices have lasting consequences."
+    },
+    "steps": {
+      "zh": [
+        "建立世界规则",
+        "保存玩家认可的选择记录",
+        "迭代剧情并核对状态"
+      ],
+      "en": [
+        "Define world rules",
+        "Store opted-in choice history",
+        "Evolve stories and check state"
+      ]
+    },
+    "reality": {
+      "zh": "仅是游戏模拟；玩家数据应可删除。",
+      "en": "This is game simulation; players should be able to delete their data."
+    }
+  },
+  {
+    "id": "083",
+    "category": "games",
+    "title": {
+      "zh": "棋盘规则实验进化",
+      "en": "Board Game Rule Evolution"
+    },
+    "summary": {
+      "zh": "让大量原创规则变体进行自我对弈，寻找平衡、策略多样性和易解释的规则组合。",
+      "en": "Run many original board-game variants through self-play to explore balance and strategy diversity."
+    },
+    "steps": {
+      "zh": [
+        "定义规则生成语法",
+        "模拟对弈和异常终局",
+        "邀请真人核对趣味性"
+      ],
+      "en": [
+        "Define rule-generation grammar",
+        "Simulate games and edge endings",
+        "Have people assess enjoyment"
+      ]
+    },
+    "reality": {
+      "zh": "自我对弈不能证明游戏好玩；实际模拟消耗算力。",
+      "en": "Self-play cannot establish fun; simulation uses real compute."
+    }
+  },
+  {
+    "id": "084",
+    "category": "games",
+    "title": {
+      "zh": "考古探险生成器",
+      "en": "Archaeology of Imagined Worlds"
+    },
+    "summary": {
+      "zh": "随机生成虚构文明的碑刻、器物和遗迹，再用交叉一致性测试让玩家自己发现历史。",
+      "en": "Generate inscriptions, artifacts and ruins of fictional civilizations, checked for internal consistency."
+    },
+    "steps": {
+      "zh": [
+        "建立原创文明年表",
+        "生成多层线索与反线索",
+        "验证多个发现路线"
+      ],
+      "en": [
+        "Create an original civilization timeline",
+        "Generate layers of clues and red herrings",
+        "Verify multiple discovery paths"
+      ]
+    },
+    "reality": {
+      "zh": "明确全为虚构，不将游戏内容冒充真实历史。",
+      "en": "Clearly label fiction; never present game artifacts as real history."
+    }
+  },
+  {
+    "id": "085",
+    "category": "games",
+    "title": {
+      "zh": "合作谜题配对机",
+      "en": "Cooperation Puzzle Engine"
+    },
+    "summary": {
+      "zh": "大量模拟玩家持有不同信息和工具的组合，找到必须沟通协作才能完成的谜题。",
+      "en": "Explore combinations of asymmetric information and abilities to create puzzles that require cooperation."
+    },
+    "steps": {
+      "zh": [
+        "定义玩家可见状态",
+        "模拟各自行动路径",
+        "验证无法单人越过关键步骤"
+      ],
+      "en": [
+        "Define what each player sees",
+        "Simulate individual action paths",
+        "Verify crucial steps require cooperation"
+      ]
+    },
+    "reality": {
+      "zh": "需真人确认不会挫败或排斥特定玩家。",
+      "en": "Check with real players that puzzles aren't alienating or exclusionary."
+    }
+  },
+  {
+    "id": "086",
+    "category": "games",
+    "title": {
+      "zh": "活着的非玩家角色",
+      "en": "Living, Bounded NPCs"
+    },
+    "summary": {
+      "zh": "让原创NPC拥有随虚构时间变化的目标与关系，不再简单重复几句对白。",
+      "en": "Give original NPCs goals and relationships that evolve over fictional time instead of repeating fixed dialogue."
+    },
+    "steps": {
+      "zh": [
+        "设定角色与边界",
+        "多轮模拟日常事件",
+        "核对可解释状态和安全对话"
+      ],
+      "en": [
+        "Define characters and boundaries",
+        "Simulate daily events over time",
+        "Check explainable state and safe dialogue"
+      ]
+    },
+    "reality": {
+      "zh": "角色没有真实意识；不得假装真人或擅存敏感信息。",
+      "en": "Characters aren't conscious; no impersonation or unauthorized sensitive memory."
+    }
+  },
+  {
+    "id": "087",
+    "category": "games",
+    "title": {
+      "zh": "无穷知识挑战库",
+      "en": "Infinite Knowledge Challenge"
+    },
+    "summary": {
+      "zh": "将大量可核查知识转成多种角度的问题，用反例搜索和真题测评迭代去重。",
+      "en": "Turn a huge verified knowledge base into varied quizzes, iterating with counterexamples and playtests."
+    },
+    "steps": {
+      "zh": [
+        "选权威开放资料",
+        "生成并审查题目变体",
+        "记录错误率与重复主题"
+      ],
+      "en": [
+        "Select authoritative open sources",
+        "Generate and review quiz variants",
+        "Track accuracy and repeated topics"
+      ]
+    },
+    "reality": {
+      "zh": "生成答案须核验；不能保证所有历史、科学争论都有唯一答案。",
+      "en": "Verify answers; not every historical or scientific dispute has one answer."
+    }
+  },
+  {
+    "id": "088",
+    "category": "games",
+    "title": {
+      "zh": "程序地牢的生态系统",
+      "en": "Procedural Dungeon Ecosystem"
+    },
+    "summary": {
+      "zh": "让虚构地牢的资源、居民与地形长期演变，持续探索由规则涌现的任务而非手写重复关卡。",
+      "en": "Evolve resources, inhabitants and terrain in a fictional dungeon to find emergent quests."
+    },
+    "steps": {
+      "zh": [
+        "定义安全游戏世界规则",
+        "长期模拟状态变化",
+        "验证任务可达且难度合理"
+      ],
+      "en": [
+        "Define safe game-world rules",
+        "Simulate evolving state",
+        "Verify reachable quests and difficulty"
+      ]
+    },
+    "reality": {
+      "zh": "游戏规则不等同现实生态；计算预算仍有限。",
+      "en": "Game rules aren't real ecology; compute remains finite."
+    }
+  },
+  {
+    "id": "089",
+    "category": "games",
+    "title": {
+      "zh": "反向游戏设计评审",
+      "en": "Reverse Playtesting"
+    },
+    "summary": {
+      "zh": "从所有可达状态中寻找无聊、卡死、重复或不公平的玩法，再自动生成改进候选。",
+      "en": "Search reachable game states for boredom, dead ends, repetition and unfairness, then propose alternatives."
+    },
+    "steps": {
+      "zh": [
+        "形式化玩法与目标",
+        "探索状态及失败模式",
+        "真人复核改良候选"
+      ],
+      "en": [
+        "Formalize gameplay and aims",
+        "Explore states and failure modes",
+        "Have players review improvements"
+      ]
+    },
+    "reality": {
+      "zh": "无法保证无限状态全覆盖；模型不替代玩家体验。",
+      "en": "Infinite state spaces can't be covered fully; player experience matters."
+    }
+  },
+  {
+    "id": "090",
+    "category": "games",
+    "title": {
+      "zh": "虚构城市的沙盘节庆",
+      "en": "Festival in a Fictional City"
+    },
+    "summary": {
+      "zh": "让玩家设计节庆，模拟大量虚构居民的偏好和行为，观察规则驱动的意外故事。",
+      "en": "Design festivals and simulate many fictional residents' preferences and behaviors to uncover rule-driven stories."
+    },
+    "steps": {
+      "zh": [
+        "选择原创城市与资源",
+        "模拟参与路线和冲突",
+        "呈现可比较的故事结果"
+      ],
+      "en": [
+        "Choose an original city and resources",
+        "Explore participation paths and conflicts",
+        "Present contrasting story outcomes"
+      ]
+    },
+    "reality": {
+      "zh": "NPC反应不能代表现实社会群体。",
+      "en": "NPC responses do not represent real social groups."
+    }
+  },
+  {
+    "id": "091",
+    "category": "futures",
+    "title": {
+      "zh": "百年反事实城市",
+      "en": "The Hundred-Year City"
+    },
+    "summary": {
+      "zh": "展开虚构城市在不同制度化约束、资源与科技路径中的长期演变，观察基础设施决策的延迟后果。",
+      "en": "Explore century-scale fictional cities under alternative resource and technology assumptions, revealing delayed infrastructure consequences."
+    },
+    "steps": {
+      "zh": [
+        "定义空间与情景假设",
+        "模拟多条长期演化路径",
+        "标注敏感变量和证据缺口"
+      ],
+      "en": [
+        "Define spatial and scenario assumptions",
+        "Explore many long-term trajectories",
+        "Mark sensitivities and evidence gaps"
+      ]
+    },
+    "reality": {
+      "zh": "这是探索性情景，不是经济或社会预测。",
+      "en": "These are exploratory scenarios, not economic or social predictions."
+    }
+  },
+  {
+    "id": "092",
+    "category": "futures",
+    "title": {
+      "zh": "千种气候适应路径",
+      "en": "Climate Adaptation Pathways"
+    },
+    "summary": {
+      "zh": "以已有公开科学情景为边界，组合多年不同环境变化与适应决策，识别方案在哪些条件下失效。",
+      "en": "Explore multi-year adaptation strategies under published climate scenarios and identify their failure conditions."
+    },
+    "steps": {
+      "zh": [
+        "选公开科学情景和区域",
+        "组合适应策略与资源限制",
+        "比较稳健性并专家复核"
+      ],
+      "en": [
+        "Choose published scenarios and regions",
+        "Explore adaptations with resource constraints",
+        "Compare robustness and seek expert review"
+      ]
+    },
+    "reality": {
+      "zh": "不自造气候预测；规划必须由相关专业人士验证。",
+      "en": "Do not invent climate forecasts; qualified experts must validate plans."
+    }
+  },
+  {
+    "id": "093",
+    "category": "futures",
+    "title": {
+      "zh": "未来语言档案舱",
+      "en": "Language Time Capsule"
+    },
+    "summary": {
+      "zh": "为濒临失传且愿意参与的语言社群构建可以逐代扩展的多模态、不同水平学习档案。",
+      "en": "Build expandable multigenerational language-learning archives for communities that choose to participate."
+    },
+    "steps": {
+      "zh": [
+        "取得社区许可和指导",
+        "整理授权语料及变体",
+        "持续回访修订并供社区管理"
+      ],
+      "en": [
+        "Obtain community permission and guidance",
+        "Organize authorized corpora and variants",
+        "Review and let the community govern access"
+      ]
+    },
+    "reality": {
+      "zh": "尊重传统知识与资料主权，不公开受限制内容。",
+      "en": "Respect knowledge sovereignty; never release restricted content."
+    }
+  },
+  {
+    "id": "094",
+    "category": "futures",
+    "title": {
+      "zh": "数字文明的万代读者",
+      "en": "Readers a Thousand Years From Now"
+    },
+    "summary": {
+      "zh": "针对数字档案在不同技术失效路径下的可读性，穷举迁移、格式说明和恢复挑战。",
+      "en": "Stress-test digital archives against future technology failures, exploring migration and recovery paths."
+    },
+    "steps": {
+      "zh": [
+        "选授权档案并记录格式",
+        "模拟格式与依赖失效",
+        "执行小规模恢复测试"
+      ],
+      "en": [
+        "Choose authorized archives and document formats",
+        "Explore format and dependency failures",
+        "Run small recovery tests"
+      ]
+    },
+    "reality": {
+      "zh": "任何方案都无法保证千年保存；需要持续维护。",
+      "en": "No plan guarantees millennial preservation; ongoing maintenance is essential."
+    }
+  },
+  {
+    "id": "095",
+    "category": "futures",
+    "title": {
+      "zh": "未来发明的反向需求树",
+      "en": "The Future Invention Backcast"
+    },
+    "summary": {
+      "zh": "想象一种合法、无害的未来能力，从它倒推几千条所需材料、知识、工具与社会配套的前置条件。",
+      "en": "Backcast from a benign future capability into thousands of dependencies across tools, knowledge and infrastructure."
+    },
+    "steps": {
+      "zh": [
+        "明确假想能力的验收条件",
+        "构建依赖与替代路径",
+        "筛选近期可验证节点"
+      ],
+      "en": [
+        "Define hypothetical acceptance conditions",
+        "Map dependencies and alternatives",
+        "Identify near-term testable milestones"
+      ]
+    },
+    "reality": {
+      "zh": "推演不是研究突破；危险或不合法的路径不纳入。",
+      "en": "Speculation isn't a breakthrough; exclude unsafe or unlawful paths."
+    }
+  },
+  {
+    "id": "096",
+    "category": "futures",
+    "title": {
+      "zh": "无数种低资源社区",
+      "en": "Low-Resource Community Futures"
+    },
+    "summary": {
+      "zh": "在不同真实资源成本假设下模拟共享维修、种植、物流与教育设施的协作组合，研究哪些方案更抗中断。",
+      "en": "Explore cooperative combinations of repair, growing, logistics and education under resource constraints."
+    },
+    "steps": {
+      "zh": [
+        "定义虚构社区与限制",
+        "模拟多种非危险合作机制",
+        "比较脆弱点和人力需求"
+      ],
+      "en": [
+        "Define a fictional community and limits",
+        "Explore benign collaboration mechanisms",
+        "Compare vulnerabilities and labor needs"
+      ]
+    },
+    "reality": {
+      "zh": "虚构结果不代表现实政策效果；需现场研究。",
+      "en": "Fictional outcomes don't establish actual policy effects; field research is needed."
+    }
+  },
+  {
+    "id": "097",
+    "category": "futures",
+    "title": {
+      "zh": "标准失传后的世界",
+      "en": "A World Without Its Standards"
+    },
+    "summary": {
+      "zh": "模拟一个长期依赖开放格式的系统失去关键协议或维护者时，探索怎样恢复互操作。",
+      "en": "Explore recovery of interoperability if a long-lived system loses critical standards or maintainers."
+    },
+    "steps": {
+      "zh": [
+        "选开放标准与依赖",
+        "生成多种技术断层情景",
+        "执行可复现恢复演练"
+      ],
+      "en": [
+        "Choose open standards and dependencies",
+        "Explore technology discontinuities",
+        "Run reproducible recovery exercises"
+      ]
+    },
+    "reality": {
+      "zh": "不能保证未来技术可用；记录开放许可与前置假设。",
+      "en": "Future tools may not exist; document licenses and assumptions."
+    }
+  },
+  {
+    "id": "098",
+    "category": "futures",
+    "title": {
+      "zh": "未来产品的全景原型",
+      "en": "Panoramic Future Prototypes"
+    },
+    "summary": {
+      "zh": "为同一无害假想能力模拟大量跨年龄、场景和资源条件的真实需求差异，构造可展示原型。",
+      "en": "Explore how a speculative benign capability might satisfy diverse needs and constraints before building a prototype."
+    },
+    "steps": {
+      "zh": [
+        "设立明确产品设想",
+        "探索多种需求及失败条件",
+        "制作并验证少量可运行原型"
+      ],
+      "en": [
+        "Set a clearly speculative concept",
+        "Explore needs and failure conditions",
+        "Build and validate a few working prototypes"
+      ]
+    },
+    "reality": {
+      "zh": "模型角色不是用户研究；必须明确哪些能力未实现。",
+      "en": "Simulated users aren't user research; distinguish unimplemented capabilities."
+    }
+  },
+  {
+    "id": "099",
+    "category": "futures",
+    "title": {
+      "zh": "太空生活的思想实验",
+      "en": "A Habitat in Your Imagination"
+    },
+    "summary": {
+      "zh": "在公开科学参数约束下探索成千种虚构太空栖居方案的空间、心理与资源取舍。",
+      "en": "Explore spatial, psychological and resource trade-offs in thousands of fictional space habitats using published parameters."
+    },
+    "steps": {
+      "zh": [
+        "选公开物理边界",
+        "模拟非工程级生活情景",
+        "呈现假设和设计取舍"
+      ],
+      "en": [
+        "Set published physical constraints",
+        "Explore non-engineering living scenarios",
+        "Present assumptions and trade-offs"
+      ]
+    },
+    "reality": {
+      "zh": "只作概念设计，不提供生命维持工程操作或安全保证。",
+      "en": "Concept design only, not life-support engineering instructions or safety guarantees."
+    }
+  },
+  {
+    "id": "100",
+    "category": "futures",
+    "title": {
+      "zh": "趋势预测的反悔记录",
+      "en": "The Forecast Revision Ledger"
+    },
+    "summary": {
+      "zh": "在长周期保存大量有条件的技术预测与后续证据，逐步学习哪些预测模型值得信任。",
+      "en": "Track many conditional technology forecasts and later evidence over time to evaluate forecasting methods."
+    },
+    "steps": {
+      "zh": [
+        "声明时间、指标和概率",
+        "按新证据记录修订",
+        "用可验证结果校准预测"
+      ],
+      "en": [
+        "Declare timing, metrics and probabilities",
+        "Record revisions against evidence",
+        "Calibrate using verifiable outcomes"
+      ]
+    },
+    "reality": {
+      "zh": "历史校准不保证未来准确；不作为投资决策。",
+      "en": "Past calibration doesn't guarantee future accuracy; not investment advice."
+    }
+  }
+]
